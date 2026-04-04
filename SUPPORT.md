@@ -34,4 +34,4 @@ We usually respond within 1-3 business days.
 
 ## 版本信息 / Version
 
-当前页面适用于 macOS 版本。
+适用平台：macOS。
