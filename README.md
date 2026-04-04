@@ -1,2 +1,2 @@
 # privacy
-Privacy Policy for ClickSimulator and other apps
+Privacy Policy for Trackpad & Mouse Drag Assistant and other apps
