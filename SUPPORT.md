@@ -1,6 +1,6 @@
 # 技术支持 / Support
 
-感谢使用「触控板拖拽助手」。
+感谢使用「触控板拖拽助手（Trackpad Drag）」。
 
 Thank you for using "Trackpad Drag".
 
