@@ -2,7 +2,7 @@
 
 **生效日期：2026年4月1日**
 
-感谢您使用 **鼠标与触控板点击助手 (ClickSimulator)**。我们非常重视您的隐私。
+感谢您使用 **触控板拖拽助手**。我们非常重视您的隐私。
 
 ## 1. 我们收集的信息
 我们**不会**在您的设备外收集、存储或传输任何个人身份信息。
@@ -23,7 +23,7 @@
 
 **Effective Date: April 1, 2026**
 
-Thank you for choosing **Mouse & Trackpad Drag Assistant (ClickSimulator)**. Your privacy is our priority.
+Thank you for choosing **Trackpad Drag**. Your privacy is our priority.
 
 ## 1. Information Collection
 We **DO NOT** collect, store, or transmit any personally identifiable information outside of your device.
