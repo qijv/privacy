@@ -1,8 +1,8 @@
 # 技术支持 / Support
 
-感谢使用「鼠标与触控板拖拽助手」。
+感谢使用「触控板拖拽助手」。
 
-Thank you for using "Mouse & Trackpad Drag Assistant".
+Thank you for using "Trackpad Drag".
 
 ## 联系方式 / Contact
 
