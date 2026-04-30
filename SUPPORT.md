@@ -1,15 +1,16 @@
 # 技术支持 / Support
 
-感谢使用「触控板拖拽助手（Trackpad Drag）」。
-
+感谢使用「触控板拖拽助手（Trackpad Drag）」。  
 Thank you for using "Trackpad Drag".
 
+---
+
 ## 联系方式 / Contact
+- **Email:** 1324235152@qq.com
+- 我们通常会在 1-3 个工作日内回复。 
+- We usually respond within 1-3 business days.
 
-- Email: 1324235152@qq.com
-
-我们通常会在 1-3 个工作日内回复。
-We usually respond within 1-3 business days.
+---
 
 ## 常见问题 / FAQ
 
@@ -21,17 +22,24 @@ We usually respond within 1-3 business days.
 
 ### 3) 内购不可用怎么办？
 请确认：
-- 已登录可用的 Apple ID
-- 网络正常
-- App Store Connect 的内购项目状态已可用
+- 已登录有效的 Apple ID。
+- 本地网络连接正常。
+- 苹果 App Store 服务状态正常。
 
-### 4) 快捷键无法生效怎么办？
-请在系统设置中确认已授予辅助功能权限，并重启应用后重试。
+### 4) 辅助按键映射（快捷键）无法生效怎么办？
+为了实现替代物理按压的辅助功能，应用必须获得系统的辅助功能权限：
+1. 请前往 macOS **「系统设置」**。
+2. 选择 **「隐私与安全性」** -> **「辅助功能」**。
+3. 确保列表中的 **「Trackpad Drag」** 已开启。
+4. 若已开启仍无效，请尝试取消勾选后重新勾选，并重启应用。
+
+---
 
 ## 隐私政策 / Privacy Policy
+[点击查看隐私政策 / View Privacy Policy](https://github.com/qijv/privacy/blob/main/PRIVACY.md)
 
-- https://github.com/qijv/privacy/blob/main/PRIVACY.md
+---
 
 ## 版本信息 / Version
-
-适用平台：macOS。
+- **适用平台：** macOS 12.0 或更高版本。
+- **当前状态：** 稳定版。
